@@ -1,0 +1,20 @@
+{
+  "name": "prepid",
+  "package": "prepid",
+  "version": "1.0.0",
+  "title": "مكتبة prepid — مكتبة prepid للغة APL للغة APL",
+  "description": "مكتبة prepid للغة APL. كلمات عربية للغة APL تلف حزمة prepid.",
+  "entry": "prepid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prepid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prepid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prepid"
+}
