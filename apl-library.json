@@ -3,7 +3,7 @@
  "package": "prepid",
  "version": "1.0.0",
  "title": "مكتبة prepid للغة APL",
- "description": "مكتبة prepid للغة APL. كلمات عربية للغة APL تلف حزمة prepid.",
+ "description": "جلب أسعار العملات وتحويلها بأسماء عربية: المصادر والأخطاء.",
  "entry": "prepid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
