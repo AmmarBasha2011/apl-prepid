@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prepid للغة APL
 
 مكتبة prepid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prepid`.
